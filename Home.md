@@ -1,3 +1,5 @@
-Welcome to the WikiRepo wiki!
+# Welcome to the WikiRepo wiki!
 
-Mabuhay Philippines!
+## Mabuhay Philippines!
+
+This is a wiki page
