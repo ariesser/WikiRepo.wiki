@@ -10,3 +10,5 @@ And this is basta pagd ahh
 isa pagd ka line
 isa pagd ka line ini nag add ako isa pagd
 gin save ko na ni cya
+
+![Taylor](https://variety.com/wp-content/uploads/2020/01/taylor-swift-variety-cover-5-16x9-1000.jpg?w=681&h=383&crop=1)
